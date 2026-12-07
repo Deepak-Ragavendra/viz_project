@@ -1,0 +1,33 @@
+image,stencil,name,family,verdict,visible_area,struct,tex,lapR,family_median_lapR,ncc_cad,reason
+BG_00.png,1,Side cover 2,Side cover,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,2,Side cover-1,Side cover,PRESENT,543870,0.571,0.76,16.6,,0.023,"struct=0.57, tex=0.76, lapR=17/CAD=41"
+BG_00.png,3,Large_washer-2,Large_washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,4,Large_washer-3,Large_washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 10 px visible in CAD render (< 1500 px)
+BG_00.png,5,Large_washer-4,Large_washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 5 px visible in CAD render (< 1500 px)
+BG_00.png,6,Large_washer-5,Large_washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,7,Large_washer-1,Large_washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 11 px visible in CAD render (< 1500 px)
+BG_00.png,8,Small_Washer_2,Small_Washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 30 px visible in CAD render (< 1500 px)
+BG_00.png,9,Small_Washer_1,Small_Washer,NOT_VISIBLE_IN_CAD,0,,,,,,only 32 px visible in CAD render (< 1500 px)
+BG_00.png,10,Nuts_M10_5,Nuts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,11,Nuts_M10_4,Nuts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 3 px visible in CAD render (< 1500 px)
+BG_00.png,12,Nuts_M10_3,Nuts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,13,Nuts_M10_2,Nuts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,14,Nuts_M10_1,Nuts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 17 px visible in CAD render (< 1500 px)
+BG_00.png,15,Bolts_M10_5,Bolts_M10,PRESENT,4079,0.757,1.555,197.8,,0.643,"struct=0.76, tex=1.56, lapR=198/CAD=137"
+BG_00.png,16,Bolts_M10_4,Bolts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 16 px visible in CAD render (< 1500 px)
+BG_00.png,17,Bolts_M10_3,Bolts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 25 px visible in CAD render (< 1500 px)
+BG_00.png,18,Bolts_M10_2,Bolts_M10,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,19,Bolts_M10_1,Bolts_M10,PRESENT,4715,0.807,1.597,189.2,,0.599,"struct=0.81, tex=1.60, lapR=189/CAD=103"
+BG_00.png,20,Nuts_M8_6,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,21,Nuts_M8_5,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 10 px visible in CAD render (< 1500 px)
+BG_00.png,22,Nuts_M8_4,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 9 px visible in CAD render (< 1500 px)
+BG_00.png,23,Nuts_M8_3,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 40 px visible in CAD render (< 1500 px)
+BG_00.png,24,Nuts_M8_2,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 26 px visible in CAD render (< 1500 px)
+BG_00.png,25,Nuts_M8_1,Nuts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 5 px visible in CAD render (< 1500 px)
+BG_00.png,26,Bolts_M8_6,Bolts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,27,Bolts_M8_5,Bolts_M8,NOT_VISIBLE_IN_CAD,0,,,,,,only 0 px visible in CAD render (< 1500 px)
+BG_00.png,28,Bolts_M8_4,Bolts_M8,PRESENT,11900,0.965,3.817,795.7,367.8588340982264,0.432,"struct=0.96, tex=3.82, lapR=796/368"
+BG_00.png,29,Bolts_M8_3,Bolts_M8,PRESENT,11580,0.896,3.289,655.1,367.8588340982264,0.511,"struct=0.90, tex=3.29, lapR=655/368"
+BG_00.png,30,Bolts_M8_2,Bolts_M8,ABSENT,12172,0.491,1.692,61.1,367.8588340982264,0.055,detail collapse vs family median (lapR=61 < 0.60x368)
+BG_00.png,31,Bolts_M8_1,Bolts_M8,ABSENT,12333,0.283,1.358,80.6,367.8588340982264,-0.012,no CAD structure supported in real image (struct=0.28 < 0.35)
+BG_00.png,32,Box,Box,PRESENT,1683406,0.769,1.255,36.4,,0.328,"struct=0.77, tex=1.26, lapR=36/CAD=25"
